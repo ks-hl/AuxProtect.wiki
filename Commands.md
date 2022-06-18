@@ -41,6 +41,8 @@ Shows a graphical representation of a player’s playtime over the last 14 days.
 Shows a graphical representation of a player’s money history using a map. (EXPERIMENTAL)
 
 `/ap money <player>`
+
+![](https://i.imgur.com/29BCwz5.png)
 # /claiminv
 Used by players to claim their recovered inventories when restored by staff. 
 
