@@ -14,20 +14,25 @@ Actions are sorted into groups. This is mostly transparent to users, except when
 ### spam
 * Hurt - Logs every event of damage between entities, including drops.
 * Inv - Logs a player opening or closing an inventory. Also logs the number of items in the inventory.
-* Land - Logs when a projectile lands, such as a trident or arrow. Useful for tracking down lost tridents.
-* Command - Logs all commands executed by all players.
 * Kill - Logs all kills between entities.
+* Land - Logs when a projectile lands, such as a trident or arrow. Useful for tracking down lost tridents.
+* Elytra - Logs when a player starts and stops elytra flight.
+* Totem - Logs when a player would have died but used a totem of undying.
 ### longterm
 * IP - Logs each unique IP address for a player, per UUID. Looking up a player under this action will list all IP addresses they’ve used to connect to the server.
-* Inventory Group
+* Username - Logs each unique username a player has had on the server.
+### Inventory Group
 * Inventory - Logs each player’s inventory on 3 occasions. Join, leave, and period. Periodic is every hour, starting at login. These are able to be viewed, recovered, and edited, depending on permissions.
 * Launch - Logs launching of projectiles, such as tridents and arrows.
 * Grab - Logs picking up of projectiles.
+* Drop - Logs item drops with a view if the item has data.
+* Pickup - Logs item pickups with a view if the item has data.
+* AHList/AHBuy - AuctionHouse implementation, logs when items are listed and bought respectively. Includes a view of each item sold.
 * Itemframe - Logs adding and removing items from item frames. The item view can be manually removed, given permission.
-* Drop - Logs item drops with a view. 
 ### commands
 * Command - Logs all commands executed by a player. Can be searched using wildcards enabling very powerful lookups.
 ### position
-* Pos - Logs each player’s position every 10 seconds.
-* TP - Logs when a player teleports.
+* Pos - Logs each player’s position every 3 seconds if they have moved since the previous log. Also logs pitch/yaw
+* TP - Logs when a player teleports. There are two entries made each teleportation: one for the origin location and one for the destination.
+_This is the only table which logs pitch and yaw data._
 
