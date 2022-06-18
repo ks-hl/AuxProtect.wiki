@@ -1,4 +1,4 @@
-Default Group
+### Default Group
 * Money - logs each player’s balance on 3 occasions. Join, leave, and periodic. Periodic is every 15 minutes on default.
 * Leash - has a state, and shows players attaching and detaching leads to and from entities, as well as tethering and untethering them to fence posts.
 * Session - logs players joining and leaving the server. Used for “/ap playtime” lookups. 
