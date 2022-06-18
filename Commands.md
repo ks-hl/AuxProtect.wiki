@@ -13,14 +13,14 @@ Most parameters can be negated using a '!'.
 * **User** - Similar to Target, but used more exclusively for the entity or player who caused the event. Can be negated and/or grouped.
 * **Action** - Search by action. You can group actions in a single lookup, but the actions you group must be from the same action group (See [Actions](https://github.com/Heliosares/AuxProtect/wiki/Actions))
 * **Target** - Typically used to specifying either a target entity/player or a target item. This is not exclusive to that use, some actions use it for other things, such as a:IP or a:Alert. Can be negated. You can also use `*` as a wildcard. Because commas are used to separate multiple parameters, they can be escaped using a `\`
-  * Example:
-  * Any target starting with 'Helios': `target:Helios*`
-  * Any target starting with 'Helios,': `target:Helios\,*`
+  * Examples:
+    * Any target starting with 'Helios': `target:Helios*`
+    * Any target starting with 'Helios,': `target:Helios\,*`
 * **Data** - Search by extra data on the end of the entry. This uses the same syntax as `target:`
 * **Radius** - Limits lookup to a box, extending the entire height of the map, with a specified radius from the player. Radius of 0 is a 1x1, Radius of 1 is a 3x3, and so on. Can be negated to lookup only outside of a radius.
   * Examples: 
-  * Within 10 blocks: `radius:10`
-  * NOT within 10 blocks: `radius:!10`
+    * Within 10 blocks: `radius:10`
+    * NOT within 10 blocks: `radius:!10`
 * **World** - Restrict a lookup to a specific world or group of worlds.
 # /ap playtime
 Shows a graphical representation of a player’s playtime over the last 14 days. Useful for determining player activity.
