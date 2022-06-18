@@ -10,8 +10,8 @@
   * View all logged inventories for Heliosares between 10 and 20 minutes ago:
     * `/ap l user:Heliosares action:inventory time:10m-20m`
 ## Parameters
-Most parameters can be negated using a '!'.
-* **Time** - Used to restrict the time of a lookup. You can also specify ranges here using a '-'.
+Most parameters can be negated using a `!`.
+* **Time** - Used to restrict the time of a lookup. You can also specify ranges here using a `-`.
   * Example: time:1d-2d
 * **Before/After** - To narrow down a time window.
 * **User** - Similar to Target, but used more exclusively for the entity or player who caused the event. Can be negated and/or grouped.
