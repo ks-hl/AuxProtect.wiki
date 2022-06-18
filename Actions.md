@@ -1,4 +1,4 @@
-### Default Group
+### default
 * Money - logs each player’s balance on 3 occasions. Join, leave, and periodic. Periodic is every 15 minutes on default.
 * Leash - has a state, and shows players attaching and detaching leads to and from entities, as well as tethering and untethering them to fence posts.
 * Session - logs players joining and leaving the server. Used for “/ap playtime” lookups. 
@@ -11,14 +11,14 @@
 * Recover - Logs when a player’s inventory is recovered from a backup.
 * Mount - Logs when a player mounts or unmounts an entity.
 * MSG - This action is only logged on the bungee/proxy side of the plugin (/apb) and logs any PM between players.
-* Spam Group
+### spam
 * Pos - Logs each player’s position every 10 seconds.
 * Hurt - Logs every event of damage between entities, including drops.
 * Inv - Logs a player opening or closing an inventory. Also logs the number of items in the inventory.
 * Land - Logs when a projectile lands, such as a trident or arrow. Useful for tracking down lost tridents.
 * Command - Logs all commands executed by all players.
 * Kill - Logs all kills between entities.
-* Long-Term Group
+### longterm
 * IP - Logs each unique IP address for a player, per UUID. Looking up a player under this action will list all IP addresses they’ve used to connect to the server.
 * Inventory Group
 * Inventory - Logs each player’s inventory on 3 occasions. Join, leave, and period. Periodic is every hour, starting at login. These are able to be viewed, recovered, and edited, depending on permissions.
