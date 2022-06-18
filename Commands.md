@@ -32,9 +32,11 @@ Most parameters can be negated using a `!`.
   * drop, pickup - Totals the number of items involved. (Not just the number of entries)
 
 # /ap playtime
-Shows a graphical representation of a player’s playtime over the last 14 days. Useful for determining player activity.
+Shows a graphical representation of a player’s playtime over the last 14 days. Useful for determining player activity. Each row is a day, each cell is an hour. The amount of online time within that hour determines the color of the cell. Playtime for that day is totaled on the right.
 
 `/ap playtime <player>`
+
+![](https://i.imgur.com/1SWs2sX.png)
 # /ap money
 Shows a graphical representation of a player’s money history using a map. (EXPERIMENTAL)
 
