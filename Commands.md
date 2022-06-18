@@ -37,10 +37,6 @@ Shows a graphical representation of a player’s playtime over the last 14 days.
 Shows a graphical representation of a player’s money history using a map. (EXPERIMENTAL)
 
 `/ap money <player>`
-# /ap purge
-This command is only for admins, this is how the old data is removed from the database.
-
-`/ap purge <table | all> <time>`
 # /claiminv
 Used by players to claim their recovered inventories when restored by staff. 
 
@@ -49,3 +45,7 @@ Used by players to claim their recovered inventories when restored by staff.
 It can also be used to revoke a restored inventory before claimed, in the event a mistake is made. 
 
 `/claiminv <name>`
+# /ap purge
+This command is only for admins, this is how the old data is removed from the database.
+
+`/ap purge <table | all> <time>`
