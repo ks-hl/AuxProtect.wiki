@@ -1,16 +1,17 @@
 ### default
-* Money - logs each player’s balance on 3 occasions. Join, leave, and periodic. Periodic is every 15 minutes on default.
 * Leash - has a state, and shows players attaching and detaching leads to and from entities, as well as tethering and untethering them to fence posts.
-* Session - logs players joining and leaving the server. Used for “/ap playtime” lookups. 
+* Session - Logs players joining and leaving the server. Used for “/ap playtime” lookups. 
 * Kick - Logs when a player is kicked from the server on a Spigot level. This does not log when a player is kicked on the Bungee level.
 * Shop - Logs ChestShop and server shop transactions
-* Respawn - Logs when a player respawns after dying.
-* Censor - Logs when a player triggers the chat filter.
 * Bucket - Logs when a player picks up or deposits an entity from a bucket.
+* Mount - Logs when a player mounts or unmounts an entity.
+* Respawn - Logs when a player respawns after dying.
 * Consume - Logs when a player consumes an item. (e.g food, potions, etc.)
 * Recover - Logs when a player’s inventory is recovered from a backup.
-* Mount - Logs when a player mounts or unmounts an entity.
-* MSG - This action is only logged on the bungee/proxy side of the plugin (/apb) and logs any PM between players.
+* Money - Logs each player’s balance on 3 occasions. Join, leave, and periodic. Periodic is every 15 minutes on default.
+* Gamemode - Logs when a player changes gamemodes.
+
+* Censor - Logs when a player triggers the chat filter.
 ### spam
 * Hurt - Logs every event of damage between entities, including drops.
 * Inv - Logs a player opening or closing an inventory. Also logs the number of items in the inventory.
