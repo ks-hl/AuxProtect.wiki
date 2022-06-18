@@ -31,9 +31,16 @@ Most parameters can be negated using a '!'.
 * **World** - Restrict a lookup to a specific world or group of worlds.
 # /ap playtime
 Shows a graphical representation of a player’s playtime over the last 14 days. Useful for determining player activity.
+
+`/ap playtime <player>`
 # /ap purge
 This command is only for admins, this is how the old data is removed from the database.
 
 `/ap purge <table | all> <time>`
 # /claiminv
-Used by players to claim their recovered inventories when restored by staff. It can also be used to revoke a restored inventory before claimed, in the event a mistake is made. (/claiminv <name>)
+Used by players to claim their recovered inventories when restored by staff. 
+
+`/claiminv`
+It can also be used to revoke a restored inventory before claimed, in the event a mistake is made. 
+
+`/claiminv <name>`
