@@ -13,7 +13,7 @@ Actions are sorted into groups. This is mostly transparent to users, except when
 * Gamemode - Logs when a player changes gamemodes.
 ### spam
 * Hurt - Logs every event of damage between entities, including drops.
-* Inv - Logs a player opening or closing an inventory. Also logs the number of items in the inventory.
+* Inv - _(not to be confused with inventory)_ - Logs a player opening or closing an inventory. Also logs the number of items in the inventory.
 * Kill - Logs all kills between entities.
 * Land - Logs when a projectile lands, such as a trident or arrow. Useful for tracking down lost tridents.
 * Elytra - Logs when a player starts and stops elytra flight.
@@ -21,8 +21,8 @@ Actions are sorted into groups. This is mostly transparent to users, except when
 ### longterm
 * IP - Logs each unique IP address for a player, per UUID. Looking up a player under this action will list all IP addresses they’ve used to connect to the server.
 * Username - Logs each unique username a player has had on the server.
-### Inventory Group
-* Inventory - Logs each player’s inventory on 3 occasions. Join, leave, and period. Periodic is every hour, starting at login. These are able to be viewed, recovered, and edited, depending on permissions.
+### inventory
+* Inventory - _(not to be confused with inv)_ - Logs each player’s inventory on 3 occasions. Join, leave, and period. Periodic is every hour, starting at login. These are able to be viewed, recovered, and edited, depending on permissions.
 * Launch - Logs launching of projectiles, such as tridents and arrows.
 * Grab - Logs picking up of projectiles.
 * Drop - Logs item drops with a view if the item has data.
