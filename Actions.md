@@ -13,7 +13,7 @@ Actions are sorted into groups. This is mostly transparent to users, except when
 * Gamemode - Logs when a player changes gamemodes.
 ### spam
 * Hurt - Logs every event of damage between entities, including drops.
-* Inv - _(not to be confused with inventory)_ - Logs a player opening or closing an inventory. Also logs the number of items in the inventory.
+* Inv - _(not to be confused with inventory)_ - Logs a player opening or closing an inventory. Also logs the number of items in the inventory. This is useful to find stealing from animal inventories.
 * Kill - Logs all kills between entities.
 * Land - Logs when a projectile lands, such as a trident or arrow. Useful for tracking down lost tridents.
 * Elytra - Logs when a player starts and stops elytra flight.
