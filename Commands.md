@@ -12,7 +12,10 @@ Most parameters can be negated using a '!'.
 * **Before/After** - To narrow down a time window.
 * **User** - Similar to Target, but used more exclusively for the entity or player who caused the event. Can be negated and/or grouped.
 * **Action** - Search by action. You can group actions in a single lookup, but the actions you group must be from the same action group (See [Actions](https://github.com/Heliosares/AuxProtect/wiki/Actions))
-* **Target** - Typically used to specifying either a target entity/player or a target item. This is not exclusive to that use, some actions use it for other things, such as a:IP or a:Alert. Can be negated.
+* **Target** - Typically used to specifying either a target entity/player or a target item. This is not exclusive to that use, some actions use it for other things, such as a:IP or a:Alert. Can be negated. You can also use `*` as a wildcard. Because commas are used to separate multiple parameters, they can be escaped using a `\`
+  * Example:
+  * Any target starting with 'Helios': `target:Helios*`
+  * Any target starting with 'Helios,': `target:Helios\,*`
 * **Data** - Search by extra data on the end of the entry. This uses the same syntax as `target:`
 * **Radius** - Limits lookup to a box, extending the entire height of the map, with a specified radius from the player. Radius of 0 is a 1x1, Radius of 1 is a 3x3, and so on. Can be negated to lookup only outside of a radius.
   * Examples: 
