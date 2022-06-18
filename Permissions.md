@@ -7,7 +7,7 @@
 * auxprotect.inv - Allows the player to view items and inventories in a read-only screen. No risk of duplication by itself.
   * auxprotect.inv.recover - Allows the player to recover a player's inventory.
   * auxprotect.inv.edit - Allows the player to remove items from an item preview. This can be used to duplicate items fairly easily, use caution when granting this.
-# Admin Permissions
+### Admin Permissions
 DANGER ZONE
 * auxprotect.admin - Notified of updates, ability to toggle debug mode, `/ap stats`, ability to specify `db:<table>` in a lookup
 * auxprotect.purge - Ability to perform database purges. This should probably only be possessed by the server owner.
