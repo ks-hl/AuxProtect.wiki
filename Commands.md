@@ -41,6 +41,7 @@ This command is only for admins, this is how the old data is removed from the da
 Used by players to claim their recovered inventories when restored by staff. 
 
 `/claiminv`
+
 It can also be used to revoke a restored inventory before claimed, in the event a mistake is made. 
 
 `/claiminv <name>`
