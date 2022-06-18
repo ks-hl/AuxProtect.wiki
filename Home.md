@@ -1,1 +1,1 @@
-Welcome to the AuxProtect wiki!
+Work in progress
