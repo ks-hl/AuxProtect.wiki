@@ -14,9 +14,9 @@ Most parameters can be negated using a `!`.
 * **Time** - Used to restrict the time of a lookup. You can also specify ranges here using a `-`.
   * Example: time:1d-2d
 * **Before/After** - To narrow down a time window. Does the same thing as a time range above, but you can specify just one or the other.
-* **User** - Similar to Target, but used more exclusively for the entity or player who caused the event. Can be negated and/or grouped.
+* **User** - The entity or player who caused the event. Can be negated and multiple users can be separated by a `,`.
 * **Action** - Search by action. You can group actions in a single lookup, but the actions you group must be from the same action group (See [Actions](https://github.com/Heliosares/AuxProtect/wiki/Actions))
-* **Target** - Typically used to specifying either a target entity/player or a target item. This is not exclusive to that use, some actions use it for other things, such as a:IP or a:Alert. Can be negated. You can also use `*` as a wildcard. Because commas are used to separate multiple parameters, they can be escaped using a `\`
+* **Target** - Typically used to specifying either a target entity/player or a target item. This is not exclusive to that use, some actions use it for other things, such as a:IP for the IP address or a:username for the username. Can be negated. You can also use `*` as a wildcard. Because commas are used to separate multiple parameters, they can be escaped using a `\`
   * Examples:
     * Any target starting with 'Helios': `target:Helios*`
     * Any target starting with 'Helios,': `target:Helios\,*`
