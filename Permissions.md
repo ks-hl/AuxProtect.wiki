@@ -1,4 +1,3 @@
-# User Permissions
 * auxprotect.lookup - Allows a player to perform lookups. This node by itself will not allow any actions to be searched
   * auxprotect.lookup.action.<action> - Grants permission to use the specified action, or use an asterisk for all actions.
   * auxprotect.lookup.playtime - Allows use of `/ap playtime`
