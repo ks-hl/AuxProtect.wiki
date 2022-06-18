@@ -10,7 +10,6 @@
   * View all logged inventories for Heliosares between 10 and 20 minutes ago:
     * `/ap l user:Heliosares action:inventory time:10m-20m`
 ## Parameters
-An action must be specified in all lookups. That is the only required parameter.
 Most parameters can be negated using a '!'.
 * **Time** - Used to restrict the time of a lookup. You can also specify ranges here using a '-'.
   * Example: time:1d-2d
