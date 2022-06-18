@@ -33,6 +33,10 @@ Most parameters can be negated using a '!'.
 Shows a graphical representation of a player’s playtime over the last 14 days. Useful for determining player activity.
 
 `/ap playtime <player>`
+# /ap money
+Shows a graphical representation of a player’s money history using a map. (EXPERIMENTAL)
+
+`/ap money <player>`
 # /ap purge
 This command is only for admins, this is how the old data is removed from the database.
 
