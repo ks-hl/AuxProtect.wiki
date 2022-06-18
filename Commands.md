@@ -2,7 +2,7 @@
 
 # /ap lookup
 ## Syntax
-/ap lookup <parameters>
+/ap lookup \<parameters\>
 ## Parameters
 * **Action** - Search by action. You can group actions in a single lookup, but the actions you group must be from the same action group (See [Actions])
 * **Radius** - Limits lookup to a box, extending the entire height of the map, with a specified radius from the player. Radius of 0 is a 1x1, Radius of 1 is a 3x3, and so on. Can be negated to lookup only outside of a radius.
