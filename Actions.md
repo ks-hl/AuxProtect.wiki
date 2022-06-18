@@ -10,8 +10,6 @@
 * Recover - Logs when a player’s inventory is recovered from a backup.
 * Money - Logs each player’s balance on 3 occasions. Join, leave, and periodic. Periodic is every 15 minutes on default.
 * Gamemode - Logs when a player changes gamemodes.
-
-* Censor - Logs when a player triggers the chat filter.
 ### spam
 * Hurt - Logs every event of damage between entities, including drops.
 * Inv - Logs a player opening or closing an inventory. Also logs the number of items in the inventory.
