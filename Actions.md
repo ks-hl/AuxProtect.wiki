@@ -1,3 +1,4 @@
+Actions are sorted into groups. This is mostly transparent to users, except when searching multiple actions at once (i.e `action:kick,session`). When doing this, only actions within the same group may be searched simultaneously. 
 ### default
 * Leash - has a state, and shows players attaching and detaching leads to and from entities, as well as tethering and untethering them to fence posts.
 * Session - Logs players joining and leaving the server. Used for “/ap playtime” lookups. 
