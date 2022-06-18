@@ -26,6 +26,11 @@ Most parameters can be negated using a `!`.
     * Within 10 blocks: `radius:10`
     * NOT within 10 blocks: `radius:!10`
 * **World** - Restrict a lookup to a specific world or group of worlds.
+## Modifiers
+* **#count** - Counts the number of entries in the lookup. Certain actions have special functionality:
+  * shop, ahbuy - Totals the net money involved.
+  * drop, pickup - Totals the number of items involved. (Not just the number of entries)
+
 # /ap playtime
 Shows a graphical representation of a player’s playtime over the last 14 days. Useful for determining player activity.
 
