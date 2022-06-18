@@ -3,7 +3,14 @@
 # /ap lookup
 ![](https://i.imgur.com/G1wZs95.png)
 ## Syntax
-/ap lookup \<parameters\>
+`/ap lookup \<parameters\>` (See below for parameters)
+* Examples:
+  * Look up all IP addresses Heliosares has used
+    * `/ap l user:Heliosares action:ip`
+  * Look up all `hurt` actions Heliosares has performed in the last 10 minutes within 30 blocks:
+    * `/ap l user:Heliosares action:hurt time:10m radius:30`
+  * View all logged inventories for Heliosares between 10 and 20 minutes ago:
+    * `/ap l user:Heliosares action:inventory time:10m-20m`
 ## Parameters
 An action must be specified in all lookups. That is the only required parameter.
 Most parameters can be negated using a '!'.
