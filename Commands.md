@@ -6,10 +6,12 @@
 /ap lookup \<parameters\>
 ## Parameters
 An action must be specified in all lookups. That is the only required parameter.
-Most parameters can be negated using a '!'. The syntax to exclude 'Heliosares' as a user would look like this:
-`/ap l user:!Heliosares action:<action>`
+Most parameters can be negated using a '!'.
 * **Action** - Search by action. You can group actions in a single lookup, but the actions you group must be from the same action group (See [Actions](https://github.com/Heliosares/AuxProtect/wiki/Actions))
 * **Radius** - Limits lookup to a box, extending the entire height of the map, with a specified radius from the player. Radius of 0 is a 1x1, Radius of 1 is a 3x3, and so on. Can be negated to lookup only outside of a radius.
+  * Examples: 
+  * Within 10 blocks: `radius:10`
+  * NOT within 10 blocks: `radius:!10`
 * **Target** - Typically used to specifying either a target entity/player or a target item. This is not exclusive to that use, some actions use it for other things, such as a:IP or a:Alert. Can be negated.
 * **Time** - Used to restrict the time of a lookup. You can also specify ranges here using a '-'.
   * Example: time:1d-2d
