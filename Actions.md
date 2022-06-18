@@ -12,7 +12,6 @@
 * Mount - Logs when a player mounts or unmounts an entity.
 * MSG - This action is only logged on the bungee/proxy side of the plugin (/apb) and logs any PM between players.
 ### spam
-* Pos - Logs each player’s position every 10 seconds.
 * Hurt - Logs every event of damage between entities, including drops.
 * Inv - Logs a player opening or closing an inventory. Also logs the number of items in the inventory.
 * Land - Logs when a projectile lands, such as a trident or arrow. Useful for tracking down lost tridents.
@@ -26,4 +25,9 @@
 * Grab - Logs picking up of projectiles.
 * Itemframe - Logs adding and removing items from item frames. The item view can be manually removed, given permission.
 * Drop - Logs item drops with a view. 
+### commands
+* Command - Logs all commands executed by a player. Can be searched using wildcards enabling very powerful lookups.
+### position
+* Pos - Logs each player’s position every 10 seconds.
+* TP - Logs when a player teleports.
 
