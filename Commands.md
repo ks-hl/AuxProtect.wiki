@@ -5,6 +5,7 @@
 /ap lookup \<parameters\>
 ## Parameters
 Most parameters can be negated using a '!'. The syntax to exclude 'Heliosares' as a user would look like this:
+
 `/ap l user:!Heliosares action:<action>`
 * **Action** - Search by action. You can group actions in a single lookup, but the actions you group must be from the same action group (See [Actions](https://github.com/Heliosares/AuxProtect/wiki/Actions))
 * **Radius** - Limits lookup to a box, extending the entire height of the map, with a specified radius from the player. Radius of 0 is a 1x1, Radius of 1 is a 3x3, and so on. Can be negated to lookup only outside of a radius.
