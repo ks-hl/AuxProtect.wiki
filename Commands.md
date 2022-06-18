@@ -3,7 +3,7 @@
 # /ap lookup
 ![](https://i.imgur.com/G1wZs95.png)
 ## Syntax
-`/ap lookup \<parameters\>` (See below for parameters)
+`/ap lookup <parameters>` (See below for parameters)
 * Examples:
   * Look up all IP addresses Heliosares has used
     * `/ap l user:Heliosares action:ip`
