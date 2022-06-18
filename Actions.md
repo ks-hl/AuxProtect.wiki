@@ -33,7 +33,7 @@ Actions are sorted into groups. This is mostly transparent to users, except when
 * Command - Logs all commands executed by a player. Can be searched using wildcards enabling very powerful lookups.
 ### position
 * Pos - Logs each player’s position every 3 seconds if they have moved since the previous log. Also logs pitch/yaw
-* TP - Logs when a player teleports. There are two entries made each teleportation: one for the origin location and one for the destination.
+* TP - Logs when a player teleports. There are two entries made for each teleportation: one for the origin location and one for the destination.
 
 _This is the only table which logs pitch and yaw data._
 
