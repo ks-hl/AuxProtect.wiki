@@ -6,11 +6,11 @@ It can be used to settle unprovoked pvp offenses, track economy problems/exploit
 AuxProtect also includes a fully functional inventory recovery system!
 
 ## Links
-Spigot: https://www.spigotmc.org/resources/auxprotect.99147
+**Spigot**: https://www.spigotmc.org/resources/auxprotect.99147
 
-bStats: https://bstats.org/plugin/bukkit/AuxProtect/14232
+**bStats**: https://bstats.org/plugin/bukkit/AuxProtect/14232
 
-Discord: https://discord.gg/eA2Ghm4EEx
+**Discord**: https://discord.gg/eA2Ghm4EEx
 
 ## Fine Print
 
