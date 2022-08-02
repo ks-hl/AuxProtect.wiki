@@ -8,7 +8,7 @@
 |auxprotect.help|`/ap help`
 |auxprotect.inv|Allows the player to view items and inventories in a read-only screen. No risk of duplication by itself.
 |auxprotect.inv.recover|Allows the player to recover a player's inventory.
-|auxprotect.inv.edit|Allows the player to remove items from an item preview. This can be used to duplicate items fairly easily, use caution when granting this.
+|auxprotect.inv.edit|Allows the player to remove items from an item preview as though it were a chest. This can be used to duplicate items fairly easily, use caution when granting this.
 ### Admin Permissions
 DANGER ZONE
 |Node|Description|
