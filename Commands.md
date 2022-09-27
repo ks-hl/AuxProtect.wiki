@@ -26,6 +26,13 @@ Most parameters can be negated using a `!`.
 * **#count** - Counts the number of entries in the lookup. Certain actions have special functionality:
   * shop, ahbuy - Totals the net money involved.
   * drop, pickup - Totals the number of items involved. (Not just the number of entries)
+* **#count-only** - A more rudimentary version of #count. This only counts the number of rows and is not limited to 500,000 entries like all other lookups.
+* **#hide-coords** - Hides coordinates from the lookup results.
+
+# /ap saveinv <player>
+Manually creates a save of the player's inventory under 'action:inventory target:manual'
+
+`/ap saveinv <player>`
 
 # /ap playtime
 Shows a graphical representation of a player’s playtime over the last 14 days. Useful for determining player activity. Each row is a day, each cell is an hour. The amount of online time within that hour determines the color of the cell. Playtime for that day is totaled on the right.
@@ -51,3 +58,6 @@ It can also be used to revoke a restored inventory before claimed, in the event 
 This command is only for admins, this is how the old data is removed from the database.
 
 `/ap purge <table | all> <time>`
+
+# /ap backup
+Can only be executed from console. Creates a backup of the SQLite database in plugins/AuxProtect/database/backups.
