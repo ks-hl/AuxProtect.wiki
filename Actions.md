@@ -47,7 +47,7 @@ Actions are sorted into groups. This is mostly transparent to users, except when
 * Pos - Logs each player’s position every 3 seconds if they have moved since the previous log. Also logs pitch/yaw
 * TP - Logs when a player teleports. There are two entries made for each teleportation: one for the origin location and one for the destination.
 
-_This is the only table which logs pitch and yaw data._
+_This is the only table which logs pitch and yaw data and fractional coordinates._
 ### towny
 * TownCreate - Logs the creation of a new town.
 * TownRename - Logs when a town is renamed.
