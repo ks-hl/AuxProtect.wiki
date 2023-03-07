@@ -22,12 +22,16 @@ Most parameters can be negated using a `!`.
 |Radius|Yes|Limits lookup to a box, extending the entire height of the map, with a specified radius from the player. Radius of 0 is a 1x1, Radius of 1 is a 3x3, and so on. Can be negated to lookup only outside of a radius.|Within 10 blocks: `radius:10`, NOT within 10 blocks: `radius:!10`
 |World|Yes|Restrict a lookup to a specific world or group of worlds.
 
-## Modifiers
+## Flags
 * **#count** - Counts the number of entries in the lookup. Certain actions have special functionality:
   * shop, ahbuy - Totals the net money involved.
   * drop, pickup - Totals the number of items involved. (Not just the number of entries)
 * **#count-only** - A more rudimentary version of #count. This only counts the number of rows and is not limited to 500,000 entries like all other lookups.
 * **#hide-coords** - Hides coordinates from the lookup results.
+* **#playtime** - Displays a graphic representation of a player's playtime. This flag is used by /ap playtime.
+* **#combine_user_target** - Adds everything from the 'user' to the 'target' and vice versa. Useful for searching a:hurt between two players
+* **#money** - Gives the executor a map with a graph of a player's money. This flag is used by /ap money, it is best to let /ap money handle it.
+* **#radius_horizontal_only** - By default AuxProtect searches within a cube of the specified radius in all directions. This flag makes the radius only apply to X and Z, matching any Y value in that column.
 
 # /ap saveinv <player>
 Manually creates a save of the player's inventory under 'action:inventory target:manual'
