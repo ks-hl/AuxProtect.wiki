@@ -4,7 +4,6 @@ Actions are sorted into groups. This is mostly transparent to users, except when
 * Session - Logs players joining and leaving the server. Used for “/ap playtime” lookups. 
 * Kick - Logs when a player is kicked from the server on a Spigot level. This does not log when a player is kicked on the Bungee level.
 * Shop - Logs ChestShop and server shop transactions
-* Bucket - Logs when a player picks up or deposits an entity from a bucket.
 * Mount - Logs when a player mounts or unmounts an entity.
 * PluginLoad - Logs when AuxProtect loads/unloads
 * Respawn - Logs when a player respawns after dying.
@@ -17,6 +16,7 @@ Actions are sorted into groups. This is mostly transparent to users, except when
 * Pay - Logs Essentials payments between players
 * Lightning - Logs environmental lightning strikes
 * Explode - Logs entity explosions, such as creepers and TNT.
+* Nametag - Logs when a player uses a nametag on an entity.
 ### spam
 * Hurt - Logs every event of damage between entities, including drops.
 * Inv - _(not to be confused with inventory)_ - Logs a player opening or closing an inventory. Also logs the number of items in the inventory. This is useful to find stealing from animal inventories.
@@ -42,7 +42,11 @@ Actions are sorted into groups. This is mostly transparent to users, except when
 * Enchant - Logs when a player uses an Enchanting table to enchant an item. The item preview shows the resulting item.
 * Smith - Logs when a player upgrades an item to netherite. The item preview shows the resulting item.
 ### commands
+* Bucket - Logs when a player picks up or deposits an entity from a bucket.
+### commands
 * Command - Logs all commands executed by a player. Can be searched using wildcards enabling very powerful lookups.
+### chat
+* Chat - Logs chat messages. Same format as a:command
 ### position
 * Pos - Logs each player’s position every 3 seconds if they have moved since the previous log. Also logs pitch/yaw
 * TP - Logs when a player teleports. There are two entries made for each teleportation: one for the origin location and one for the destination.
