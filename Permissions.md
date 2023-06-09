@@ -2,6 +2,7 @@
 |-|-|
 |auxprotect.lookup|Allows a player to perform lookups. This node by itself will not allow any actions to be searched
 |auxprotect.lookup.action.\<action\>|Grants permission to use the specified action, or use an asterisk for all actions. (See [Actions](https://github.com/Heliosares/AuxProtect/wiki/Actions))
+|auxprotect.lookup.action.session.ip|Allows a player to view IP information in a:session
 |auxprotect.lookup.playtime|Allows use of `/ap playtime`
 |auxprotect.lookup.money|Allows use of `/ap money`
 |auxprotect.tp|Ability to teleport to entries by clicking the coordinates. This should usually be given to all players with `/ap lookup`
