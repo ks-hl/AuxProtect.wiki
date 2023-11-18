@@ -50,6 +50,10 @@ Shows a graphical representation of a player’s money history using a map. (EXP
 `/ap money <player>`
 
 ![](https://i.imgur.com/29BCwz5.png)
+# /ap inventory
+An alias for `/ap l action:inventory user:<player> time:[time]`. Shows a lookup of the player's inventory logs over the time range specified, or 2 weeks if not specified.
+
+`/ap inventory <player> [time]`
 # /claiminv
 Used by players to claim their recovered inventories when restored by staff. 
 
