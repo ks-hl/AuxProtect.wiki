@@ -5,8 +5,19 @@ It can be used to settle unprovoked pvp offenses, track economy problems/exploit
 
 AuxProtect also includes a fully functional inventory recovery system!
 
+## Getting started
+* [Installation](Installation) - requirements, supported servers and optional plugin hooks
+* [Configuration](Configuration) - every option in `config.yml`
+* [Commands](Commands) - `/ap lookup` and every other command
+* [Actions](Actions) - everything AuxProtect logs, and which group each action belongs to
+* [Permissions](Permissions) - permission nodes for staff and admins
+* [Database](Database) - SQLite and MySQL, upgrades, purging, importing and exporting
+* [Developer API](Developer-API) - logging your own plugin's actions
+
 ## Links
 **Spigot**: https://www.spigotmc.org/resources/auxprotect.99147
+
+**GitHub**: https://github.com/ks-hl/AuxProtect
 
 **bStats**: https://bstats.org/plugin/bukkit/AuxProtect/14232
 
