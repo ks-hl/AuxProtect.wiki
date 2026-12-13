@@ -2,8 +2,7 @@
 
 ## Requirements
 * **Java 17 or newer.** (Your Minecraft version may need a newer Java on its own; AuxProtect runs on whatever your server runs, from 17 up.)
-* **Spigot or Paper 1.18 or newer**, including the current releases. Forks of Paper (Purpur, etc.) work the same way.
-* **Velocity** (optional) - AuxProtect also runs on a Velocity proxy, where it logs network-wide events. See [Velocity](#velocity) below.
+* **Spigot or Paper 1.19.4 or newer**, including the current releases. Forks of Paper (Purpur, etc.) work the same way. Mount and dismount rows need 1.20.3 or newer, and loot-dispense rows need 1.21.1 or newer.
 
 No other plugins are required.
 
@@ -34,11 +33,6 @@ AuxProtect hooks into these plugins when they are installed. Actions that need a
 |Towny|The whole `towny` group of actions and `townyname`|
 
 See [Actions](Actions) for what each action logs.
-
-## Velocity
-Put the same jar in the proxy's `plugins` folder. On Velocity, AuxProtect logs sessions (with the player's IP address), the server a player connects to (`connect`), kicks, chat and commands. Its command is `/apv` (also `/apb` and `/auxprotectvelocity`) instead of `/ap`.
-
-If you also run AuxProtect on the backend servers and want them to share data, point them all at the same MySQL database. The proxy only creates and uses the tables it needs.
 
 ## bStats and update checks
 * AuxProtect sends anonymous usage statistics to [bStats](https://bstats.org/plugin/bukkit/AuxProtect/14232) on Spigot. You can turn this off for all plugins in `plugins/bStats/config.yml`.

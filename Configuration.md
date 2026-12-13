@@ -8,7 +8,7 @@ Times written as intervals (`Interval`, `Diff-Interval`) are in **milliseconds**
 
 |Key|Default|Description|
 |-|-|-|
-|`lang`|`en-us`|Language file to use, from `plugins/AuxProtect/lang/`. Included: `en-us`, `pt-br`, `ru-ru`, `zh-cn`.|
+|`lang`|`en-us`|Language file to use, from `plugins/AuxProtect/lang/`. Included: `en-us`, `de-de`, `es-es`, `fr-fr`, `ja-jp`, `pt-br`, `pt-pt`, `ru-ru`, `zh-cn`.|
 |`OverrideCommands`|`false`|Makes AuxProtect run `/ap`, `/auxprotect` and `/claiminv` itself, before any other plugin can handle them. Only turn this on if another plugin is taking those commands.|
 |`SanitizeUnicode`|`false`|Strips unusual characters before they are written. Only needed if you see errors like `Incorrect string value: '\xE1\x83\xA0' for column 'data'` on MySQL.|
 |`Indexing`|`true`|Builds database indexes that make lookups much faster, at the cost of more disk space (roughly 50% more).|
